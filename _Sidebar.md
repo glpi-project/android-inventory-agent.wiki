@@ -1,6 +1,6 @@
 * [Home](#home)
-* How to install
-* How to use
-* How it works
-* How to build
-* Code documentation
+* [How it works](#how-it-works)
+* [Installation](#installation)
+* [Inventory Specifications](https://github.com/flyve-mdm/flyve-mdm-android-inventory-agent/wiki/inventory-specifications)
+* [Code documentation](https://github.com/flyve-mdm/flyve-mdm-android-inventory-agent/wiki/code-documentation)
+* [How to contribute](#how-to-contribute)
