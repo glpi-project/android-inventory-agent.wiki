@@ -1,1 +1,82 @@
-# Inventory Specifications
+We created our own library from the Fusion Inventory Agent following the [Inventory Protocol](http://fusioninventory.org/documentation/dev/spec/protocol/inventory.html "Click here to learn more"). Here is a detailed list with the current information gathered by the Inventory Agent.
+
+- USB
+    - Class 
+    - Product ID 
+    - Vendor ID 
+    - Subclass
+- Sensors
+    - Name
+    - Manufacturer 
+    - Type
+    - Power 
+    - Version
+- Software
+    - Name 
+    - Version 
+    - Filesize 
+    - From
+- Memories
+    - Description 
+    - Capacity
+- Cameras
+    - Resolutions
+- Networks
+    - Type 
+    - Speed 
+    - BSSID 
+    - SSID 
+    - IP Gateway 
+    - IP Address 
+    - IP Mask 
+    - IP DHCP
+- Battery
+    - Chemistry 
+    - Temperature 
+    - Voltage 
+    - Level 
+    - Health 
+    - Status
+- CPUs
+    - Name
+    - Speed
+- BIOS
+    - BIOS release date 
+    - BIOS Manufacturer
+    - BIOS Version
+    - System Model
+    - SSN
+- Inputs
+    - Keyboard 
+    - Touchscreen
+- Drives
+    - Volumn
+    - Total 
+    - Free
+- Accesslog
+    - Log date 
+    - User ID
+- SIM Cards
+    - Country
+    - Operator code 
+    - Operator Name 
+    - Serial SERIAL
+    - State 
+    - Line number 
+    - Subscriber ID
+- Environments variables
+    - Key 
+    - Value
+- JVM
+    - Name 
+    - Language 
+    - Vendor 
+    - Runtime 
+    - Home 
+    - Version 
+    - Classpath
+- Videos
+    - Resolution
+
+
+You can download example files [here](http://flyve.org/flyve-mdm-android-inventory-agent/#samples).
